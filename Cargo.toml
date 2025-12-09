@@ -5,8 +5,8 @@ edition = "2024"
 
 [dependencies]
 # patched Ferret impl without bootstrapping.
-mpz-core = { git = "https://github.com/themighty1/mpz", rev = "feat/ferret_no_bootstrap", features = ["rayon"] }
-mpz-ot-core = { git = "https://github.com/themighty1/mpz", rev = "feat/ferret_no_bootstrap", features = ["rayon"] }
+mpz-core = { git = "https://github.com/themighty1/mpz", branch = "feat/ferret_no_bootstrap", features = ["rayon"] }
+mpz-ot-core = { git = "https://github.com/themighty1/mpz", branch = "feat/ferret_no_bootstrap", features = ["rayon"] }
 rand = "0.9"
 rand_chacha = "0.9"
 serde = { version = "1", features = ["derive"] }
